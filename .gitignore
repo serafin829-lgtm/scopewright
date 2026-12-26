@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+*.log
+video-build/
+qa/
+source-home.md
+source-rules.md
+extra-0.md
+extra-1.md
+ADVERSARIAL_REVIEW.md
+__pycache__/
+*.pyc

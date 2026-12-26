@@ -1,0 +1,16 @@
+{
+  "name": "scopewright",
+  "version": "1.0.0",
+  "description": "A proposal that shows its work: messy client brief in, scoped catalog price and contradictions out. Nebius Token Factory structures the brief; the price stays deterministic.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node dev-server.mjs",
+    "test": "node tests/run.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

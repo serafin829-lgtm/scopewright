@@ -1,0 +1,4 @@
+# dist-worker.js is a single bundle: API + embedded interface (HTML, CSS, JS).
+name = "scopewright"
+main = "dist-worker.js"
+compatibility_date = "2026-12-01"
